@@ -1,0 +1,240 @@
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("p8.png") no-repeat center center;
+  background-size: 500px auto;
+  opacity: 0.10;
+  z-index: -1;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    background-color: #FFFACD; 
+    color: #003366; 
+    position: relative;
+  z-index: 0;
+    height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #B3E5FF; 
+    padding: 10px 10px;
+    z-index: 1000;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    height: 35px;
+    width: 35px;
+    object-fit: contain;
+}
+
+.brand-name {
+    color: #FFD700;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.nav-right a {
+    color: #003366;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.nav-right a:hover {
+    color: #007BFF;
+    text-decoration: underline;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+section h1, section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #003366; 
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-content, .overlay {
+    background: none;
+    padding: 0;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+#section1 {
+    background-image: url("123.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #FFFFFF;
+}
+
+#section1 .hero-content {
+    background: rgba(0, 51, 102, 0.6); 
+    padding: 60px;
+    border-radius: 15px;
+    backdrop-filter: blur(2px);
+}
+
+#section1 h1 {
+    font-size: 4rem;
+    color: #FFD700; 
+}
+
+#section1 p {
+    font-weight: 300;
+    font-size: 1.2rem;
+}
+
+#section2 {
+    background-color: #B3E5FF; 
+}
+
+#section3 {
+    background-color: #FFFACD; 
+}
+
+#section4 {
+    background-color: #003366; 
+    color: #FFFFFF;
+}
+
+#section4 h1, #section4 h3 {
+    color: #FFD700; 
+}
+
+#section5 {
+    background: linear-gradient(90deg, #FFFACD, #B3E5FF);
+    color: #003366;
+}
+
+#section5 h1 {
+    color: #0056B3;
+    font-size: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+    justify-items: center;
+    background-color: rgba(255, 250, 205, 0.3);
+    border-radius: 10px;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background: #E0F7FA;
+    border-radius: 8px;
+    padding: 15px;
+    border: 1px solid #BEE3F8;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+    color: #003366;
+    text-decoration: none;
+    width: 100%;
+    max-width: 300px;
+    overflow: hidden;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+.product h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #003366;
+    margin: 0;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-color: #FFD700; 
+}
+
+.product:hover img {
+    transform: scale(1.03);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #003366;
+    color: #FFD700; 
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .nav-right {
+        display: none;
+    }
+
+    .nav-container {
+        justify-content: center;
+    }
+
+    #section1 h1 {
+        font-size: 3rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+}
